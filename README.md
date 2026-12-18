@@ -1,44 +1,139 @@
-Bonjour à toutes et à tous ! 👋
+# 👋 Hi, I'm OKINGS | OKINGS TECH
 
-Je suis Okings, ingénieur en informatique, passionné par les nouvelles technologies, le développement logiciel et l'innovation numérique.
+<div align="center">
 
-À travers mon profil GitHub, je partage mon travail, mes projets et mon évolution dans le domaine du développement informatique. Je m'intéresse particulièrement à la conception et au développement de solutions numériques modernes, performantes et évolutives, capables de répondre à des problématiques concrètes.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;Mobile+%26+Backend+Engineer;FinTech+%26+Digital+Innovation;Building+Technology+for+Tomorrow" alt="Typing SVG" />
 
-🚀 Mes principaux domaines d'intérêt :
+### Software Engineer | Full Stack Developer | Tech Innovator
 
-Développement Full Stack et applications web.
+*Building digital solutions. Connecting ideas with technology.*
 
-Développement mobile avec React Native et Expo.
+[![GitHub followers](https://img.shields.io/github/followers/okings69?style=for-the-badge&logo=github&color=007ACC)](https://github.com/okings69)
+[![GitHub stars](https://img.shields.io/github/stars/okings69?style=for-the-badge&logo=github&color=00C8FF)](https://github.com/okings69?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=okings69&style=for-the-badge&color=007ACC)
 
-Backend et conception d'API avec NestJS, Laravel et .NET.
+</div>
 
-Gestion de bases de données avec PostgreSQL.
+---
 
-FinTech, paiements numériques et solutions financières.
+## 👨‍💻 ABOUT ME
 
-Intelligence artificielle, cybersécurité et innovation technologique.
+Bonjour et bienvenue sur mon univers technologique !
 
-Architecture logicielle et conception de systèmes numériques.
+Je suis **Okings**, ingénieur en informatique, passionné par l'ingénierie logicielle, les nouvelles technologies et l'innovation numérique.
 
-💡 Quelques projets sur lesquels je travaille :
+Je conçois et développe des solutions numériques modernes, évolutives et performantes, avec une approche orientée vers la résolution de problèmes réels et la création de valeur.
 
-NZILA : plateforme de livraison collaborative.
+À travers mes projets, j'explore différentes dimensions de l'ingénierie logicielle : du développement Full Stack à l'architecture Backend, en passant par les applications mobiles, la FinTech et les systèmes numériques.
 
-AuraPay : solution FinTech de paiement et de gestion de portefeuilles numériques.
+Mon ambition est de contribuer à la transformation numérique en Afrique et à l'international.
 
-PICKBOX : écosystème de commerce et de livraison avec points relais.
+---
 
-C.E.P.A.M : plateforme institutionnelle dédiée au secteur agro-pastoral et agro-industriel.
+## 🚀 TECHNOLOGY STACK
 
-🎯 Ma vision :
+<div align="center">
 
-Mettre la technologie au service du développement, transformer les idées en solutions concrètes et contribuer à la création d'un écosystème numérique innovant, particulièrement en Afrique et à l'international.
+### Languages & Development
 
-Je suis toujours ouvert aux échanges, aux collaborations, aux nouveaux défis technologiques et aux opportunités de développement.
+<img src="https://skillicons.dev/icons?i=ts,js,cs,php,python" />
 
-Construire. Innover. Apprendre. Partager.
+### Frontend & Mobile
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=okings69&theme=cobalt)](https://git.io/streak-stats)
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 
+### Backend & Frameworks
 
-Bienvenue sur mon GitHub ! 🚀
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,dotnet" />
+
+### Database & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,git,github" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma,bash" />
+
+</div>
+
+---
+
+## 💡 FEATURED PROJECTS
+
+### 🚚 NZILA — Move Smart
+Collaborative delivery platform connecting senders with transporters already traveling along their routes.
+
+**Focus:** Logistics · Mobility · Collaborative Economy
+
+### 💳 AuraPay
+Mobile-first FinTech solution focused on digital wallets, financial transactions, secure authentication and digital payments.
+
+**Focus:** FinTech · Digital Payments · Financial Technology
+
+### 📦 PICKBOX
+A digital commerce and delivery ecosystem built around pickup points, merchants and customers.
+
+**Focus:** E-commerce · Logistics · Digital Platforms
+
+### 🌱 C.E.P.A.M
+Institutional digital platform dedicated to an agro-pastoral and agro-industrial development initiative in Cameroon.
+
+**Focus:** Digital Transformation · Agriculture · Industry
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=okings69&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=okings69&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=okings69&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/okings69/okings69/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+## 🎯 MY VISION
+
+I believe technology is more than just code: it is a powerful driver of economic, social and industrial transformation.
+
+My goal is to design innovative digital solutions, contribute to the growth of Africa's technology ecosystem and build products with the potential to create an international impact.
+
+**My principles:**
+
+- Continuous learning and improvement.
+- Clean, maintainable and scalable code.
+- Innovation through practical solutions.
+- Knowledge sharing and collaboration.
+- Technology with meaningful impact.
+
+---
+
+## 🤝 LET'S CONNECT
+
+I'm open to innovative projects, technical collaborations, professional opportunities and meaningful conversations with developers, engineers and technology enthusiasts.
+
+<div align="center">
+
+### ⚡ BUILD. INNOVATE. LEARN. SHARE.
+
+**Transforming ideas into solutions. Building the technology of tomorrow.**
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
