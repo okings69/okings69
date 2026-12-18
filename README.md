@@ -18,15 +18,15 @@
 
 ## 👨‍💻 ABOUT ME
 
-Bonjour et bienvenue sur mon univers technologique !
+Welcome to my technological world!
 
-Je suis **Okings**, ingénieur en informatique, passionné par l'ingénierie logicielle, les nouvelles technologies et l'innovation numérique.
+I'm **Okings**, a Computer Engineer passionate about software engineering, emerging technologies, and digital innovation.
 
-Je conçois et développe des solutions numériques modernes, évolutives et performantes, avec une approche orientée vers la résolution de problèmes réels et la création de valeur.
+I design and develop modern, scalable, and high-performance digital solutions, focusing on solving real-world problems and creating meaningful value.
 
-À travers mes projets, j'explore différentes dimensions de l'ingénierie logicielle : du développement Full Stack à l'architecture Backend, en passant par les applications mobiles, la FinTech et les systèmes numériques.
+Through my projects, I explore different areas of software engineering, including Full Stack Development, Backend Architecture, Mobile Applications, FinTech, and digital systems.
 
-Mon ambition est de contribuer à la transformation numérique en Afrique et à l'international.
+My ambition is to contribute to digital transformation in Africa and internationally.
 
 ---
 
@@ -61,24 +61,41 @@ Mon ambition est de contribuer à la transformation numérique en Afrique et à 
 ## 💡 FEATURED PROJECTS
 
 ### 🚚 NZILA — Move Smart
-Collaborative delivery platform connecting senders with transporters already traveling along their routes.
+
+A collaborative delivery platform connecting senders with transporters already traveling along their routes.
 
 **Focus:** Logistics · Mobility · Collaborative Economy
 
 ### 💳 AuraPay
-Mobile-first FinTech solution focused on digital wallets, financial transactions, secure authentication and digital payments.
+
+A mobile-first FinTech solution focused on digital wallets, financial transactions, secure authentication, and digital payments.
 
 **Focus:** FinTech · Digital Payments · Financial Technology
 
 ### 📦 PICKBOX
-A digital commerce and delivery ecosystem built around pickup points, merchants and customers.
+
+A digital commerce and delivery ecosystem built around pickup points, merchants, and customers.
 
 **Focus:** E-commerce · Logistics · Digital Platforms
 
 ### 🌱 C.E.P.A.M
-Institutional digital platform dedicated to an agro-pastoral and agro-industrial development initiative in Cameroon.
+
+An institutional digital platform dedicated to an agro-pastoral and agro-industrial development initiative in Cameroon.
 
 **Focus:** Digital Transformation · Agriculture · Industry
+
+---
+
+## 🛠️ TECHNICAL INTERESTS
+
+- 💻 Full Stack Web Development
+- 📱 Cross-platform Mobile Development
+- ⚙️ Backend Engineering & API Development
+- 🗄️ Database Design & Management
+- 💳 Financial Technology & Digital Payments
+- 🤖 Artificial Intelligence
+- 🔐 Cybersecurity
+- 🏗️ Software Architecture & System Design
 
 ---
 
@@ -110,14 +127,14 @@ Institutional digital platform dedicated to an agro-pastoral and agro-industrial
 
 ## 🎯 MY VISION
 
-I believe technology is more than just code: it is a powerful driver of economic, social and industrial transformation.
+I believe technology is more than just code: it is a powerful driver of economic, social, and industrial transformation.
 
-My goal is to design innovative digital solutions, contribute to the growth of Africa's technology ecosystem and build products with the potential to create an international impact.
+My goal is to design innovative digital solutions, contribute to the growth of Africa's technology ecosystem, and build products with the potential to create an international impact.
 
 **My principles:**
 
 - Continuous learning and improvement.
-- Clean, maintainable and scalable code.
+- Clean, maintainable, and scalable code.
 - Innovation through practical solutions.
 - Knowledge sharing and collaboration.
 - Technology with meaningful impact.
@@ -126,7 +143,7 @@ My goal is to design innovative digital solutions, contribute to the growth of A
 
 ## 🤝 LET'S CONNECT
 
-I'm open to innovative projects, technical collaborations, professional opportunities and meaningful conversations with developers, engineers and technology enthusiasts.
+I'm open to innovative projects, technical collaborations, professional opportunities, and meaningful conversations with developers, engineers, and technology enthusiasts.
 
 <div align="center">
 
