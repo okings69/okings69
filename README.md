@@ -1,156 +1,66 @@
-# 👋 Hi, I'm OKINGS | OKINGS TECH
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;Mobile+%26+Backend+Engineer;FinTech+%26+Digital+Innovation;Building+Technology+for+Tomorrow" alt="Typing SVG" />
+# Okings
 
-### Software Engineer | Full Stack Developer | Tech Innovator
+**Software Engineer · Full Stack & Backend** · Aura Tech Consulting
 
-*Building digital solutions. Connecting ideas with technology.*
+Building digital products for logistics, payments and commerce in Africa.
 
-[![GitHub followers](https://img.shields.io/github/followers/okings69?style=for-the-badge&logo=github&color=007ACC)](https://github.com/okings69)
-[![GitHub stars](https://img.shields.io/github/stars/okings69?style=for-the-badge&logo=github&color=00C8FF)](https://github.com/okings69?tab=repositories)
-![Profile Views](https://komarev.com/ghpvc/?username=okings69&style=for-the-badge&color=007ACC)
+[![NZILA](https://img.shields.io/badge/Live-NZILA%20Move%20Smart-0A66C2?style=flat-square)](https://nzila.pages.dev/)
+[![GitHub](https://img.shields.io/github/followers/okings69?label=Follow&style=flat-square&logo=github&color=24292f)](https://github.com/okings69)
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+### About
 
-Welcome to my technological world!
+I'm a computer engineer focused on designing and shipping scalable web and mobile products — from API and database design to the interfaces people actually use.
 
-I'm **Okings**, a Computer Engineer passionate about software engineering, emerging technologies, and digital innovation.
-
-I design and develop modern, scalable, and high-performance digital solutions, focusing on solving real-world problems and creating meaningful value.
-
-Through my projects, I explore different areas of software engineering, including Full Stack Development, Backend Architecture, Mobile Applications, FinTech, and digital systems.
-
-My ambition is to contribute to digital transformation in Africa and internationally.
+My work centers on problems with real-world impact in Africa: moving goods more efficiently, making digital payments accessible, and helping local businesses go digital.
 
 ---
 
-## 🚀 TECHNOLOGY STACK
+### Featured work
+
+| Project | What it is | Domain |
+|---|---|---|
+| **[NZILA — Move Smart](https://nzila.pages.dev/)** | Collaborative delivery platform in Kinshasa that matches senders with transporters already travelling their route. Client app, transporter app, merchant space and admin back office. | Logistics · Mobility |
+| **AuraPay** | Mobile-first digital wallet: payments, transfers and secure authentication. | FinTech |
+| **PICKBOX** | Commerce and delivery ecosystem built around pickup points, merchants and customers. | E-commerce · Logistics |
+| **C.E.P.A.M** | Institutional website for an agro-pastoral and agro-industrial development initiative in Cameroon. | Agriculture · Industry |
+
+---
+
+### Tech stack
 
 <div align="center">
 
-### Languages & Development
-
-<img src="https://skillicons.dev/icons?i=ts,js,cs,php,python" />
-
-### Frontend & Mobile
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-
-### Backend & Frameworks
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,dotnet" />
-
-### Database & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,git,github" />
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,bash" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,php,cs&perline=10" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,nestjs,laravel,dotnet&perline=10" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,git,figma&perline=10" />
 
 </div>
 
----
-
-## 💡 FEATURED PROJECTS
-
-### 🚚 NZILA — Move Smart
-
-A collaborative delivery platform connecting senders with transporters already traveling along their routes.
-
-**Focus:** Logistics · Mobility · Collaborative Economy
-
-### 💳 AuraPay
-
-A mobile-first FinTech solution focused on digital wallets, financial transactions, secure authentication, and digital payments.
-
-**Focus:** FinTech · Digital Payments · Financial Technology
-
-### 📦 PICKBOX
-
-A digital commerce and delivery ecosystem built around pickup points, merchants, and customers.
-
-**Focus:** E-commerce · Logistics · Digital Platforms
-
-### 🌱 C.E.P.A.M
-
-An institutional digital platform dedicated to an agro-pastoral and agro-industrial development initiative in Cameroon.
-
-**Focus:** Digital Transformation · Agriculture · Industry
+**Languages** TypeScript, JavaScript, Python, PHP, C#
+**Frontend** React, Next.js, Tailwind CSS
+**Backend** Node.js, NestJS, Laravel, .NET — REST APIs, authentication & KYC flows
+**Data & infra** PostgreSQL, MySQL, Docker, Linux, Cloudflare Pages, Render
 
 ---
 
-## 🛠️ TECHNICAL INTERESTS
+### What I care about
 
-- 💻 Full Stack Web Development
-- 📱 Cross-platform Mobile Development
-- ⚙️ Backend Engineering & API Development
-- 🗄️ Database Design & Management
-- 💳 Financial Technology & Digital Payments
-- 🤖 Artificial Intelligence
-- 🔐 Cybersecurity
-- 🏗️ Software Architecture & System Design
+- **Security by design** — authentication, identity verification and data protection built in from day one
+- **Clean, maintainable code** — architecture that can grow without being rewritten
+- **Practical products** — solutions shaped by local constraints: mobile money, low bandwidth, cost-sensitive users
 
 ---
 
-## 📊 GITHUB STATISTICS
+### Contact
 
-<div align="center">
+Open to collaborations, freelance missions and product partnerships.
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=okings69&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=okings69&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=okings69&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/okings69/okings69/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
-</div>
-
----
-
-## 🎯 MY VISION
-
-I believe technology is more than just code: it is a powerful driver of economic, social, and industrial transformation.
-
-My goal is to design innovative digital solutions, contribute to the growth of Africa's technology ecosystem, and build products with the potential to create an international impact.
-
-**My principles:**
-
-- Continuous learning and improvement.
-- Clean, maintainable, and scalable code.
-- Innovation through practical solutions.
-- Knowledge sharing and collaboration.
-- Technology with meaningful impact.
-
----
-
-## 🤝 LET'S CONNECT
-
-I'm open to innovative projects, technical collaborations, professional opportunities, and meaningful conversations with developers, engineers, and technology enthusiasts.
-
-<div align="center">
-
-### ⚡ BUILD. INNOVATE. LEARN. SHARE.
-
-**Transforming ideas into solutions. Building the technology of tomorrow.**
-
-⭐ Thanks for visiting my GitHub profile!
-
-</div>
+<!-- Ajoute ici ton e-mail pro et ton LinkedIn, par exemple :
+📫 **you@auratech-consulting.com** · [LinkedIn](https://linkedin.com/in/...)
+-->
